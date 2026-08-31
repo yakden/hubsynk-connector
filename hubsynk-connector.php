@@ -2,7 +2,7 @@
 /**
  * Plugin Name: HubSynk Connector
  * Plugin URI: https://hubsynk.ru/integraciya-sistem
- * Description: Компаньон платформы ХабСинк (hubsynk.ru): применяет исторические даты заказов, созданных интеграцией, сразу обновляет аналитику WooCommerce и сообщает платформе свою версию. Наружу ничего не отправляет.
+ * Description: Companion plugin for the HubSynk integration platform (hubsynk.ru): applies historical dates to orders created by the integration, refreshes WooCommerce analytics instantly and reports its version to the platform. Sends nothing externally.
  * Version: 1.1.0
  * Author: HubSynk
  * Author URI: https://hubsynk.ru
